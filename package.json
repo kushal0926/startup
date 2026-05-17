@@ -1,0 +1,26 @@
+{
+  "name": "startup",
+  "private": true,
+  "type": "module",
+  "description": "root package.json",
+  "author": "moks",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.8.3",
+    "tsx": "^4.22.0",
+    "typescript": "^6.0.3"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.1.1",
+      "onFail": "download"
+    }
+  },
+  "dependencies": {
+    "@eslint/js": "^9.39.4",
+    "eslint": "^10.4.0",
+    "globals": "^17.6.0",
+    "typescript-eslint": "^8.59.3"
+  }
+}

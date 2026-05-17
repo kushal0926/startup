@@ -1,0 +1,16 @@
+{
+  "name": "@startup/database",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "devDependencies": {
+    "@startup/typescript-config": "workspace:*"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "drizzle-orm": "^0.43.1"
+  }
+}

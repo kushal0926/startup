@@ -1,0 +1,28 @@
+version: "3"
+
+tasks:
+  dev:
+    desc: start all apps in dev the mode
+    cmds:
+      - pnpm --parallel --filter './apps/*' dev
+
+  build:
+    desc: build packages then apps
+    cmds:
+      - pnpm --filter './packages/*' build
+      - pnpm --filter './apps/*' build
+
+  lint:
+    desc: lint all the packages
+    cmds:
+      - pnpm --parallel -r lint
+
+  type-check:
+    desc: type check all the packages
+    cmds:
+      - pnpm --parallel -r type-check
+
+  install:
+    desc: install all the dependencies
+    cmds:
+      - pnpm install

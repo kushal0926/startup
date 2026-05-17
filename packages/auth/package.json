@@ -1,0 +1,16 @@
+{
+  "name": "@startup/auth",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "devDependencies": {
+    "@startup/typescript-config": "workspace:*"
+  },
+  "dependencies": {
+    "@startup/database": "workspace:*",
+    "better-auth": "^1.6.11"
+  }
+}

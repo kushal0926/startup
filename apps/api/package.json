@@ -1,0 +1,27 @@
+{
+  "name": "@startup/api",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@startup/auth": "workspace:*",
+    "@startup/database": "workspace:*",
+    "@startup/models": "workspace:*",
+    "cors": "^2.8.6",
+    "express": "^4.22.2"
+  },
+  "devDependencies": {
+    "@startup/tooling": "workspace:*",
+    "@startup/typescript-config": "workspace:*",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.25",
+    "@types/node": "^22.19.19",
+    "tsx": "^4.22.0"
+  }
+}
